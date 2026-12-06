@@ -1,36 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="antialiased">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Questões MEDUEFS 4º Ano (781 questões)</title>
-  <!-- Google Tag Manager (GTM-WRR583JS) com Consent Mode v2 -->
+  <!-- Google Consent Mode v2 + Google Tag (GTM-WRR583JS) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      analytics_storage: 'denied',
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied'
-    });
-    gtag('js', new Date());
-    window.__rgLoadGTM = function() {
-      if (window.__rgGtmLoaded) return;
-      window.__rgGtmLoaded = true;
-      gtag('consent', 'update', { analytics_storage: 'granted' });
-      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-      var s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WRR583JS';
-      document.head.appendChild(s);
-    };
+    var __rgConsent = 'denied';
     try {
       if (localStorage.getItem('meduefs_cookie_consent') === 'accepted') {
-        window.__rgLoadGTM();
+        __rgConsent = 'granted';
       }
     } catch (e) {}
+    gtag('consent', 'default', {
+      analytics_storage: __rgConsent,
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    gtag('js', new Date());
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WRR583JS"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Questões MEDUEFS 4º Ano (781 questões)</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -235,6 +229,8 @@
   </style>
 </head>
 <body class="rg-paper-bg text-[#111111] dark:text-slate-100 antialiased min-h-screen flex flex-col transition-colors duration-200">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WRR583JS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <a href="#questionStage" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[90] focus:px-3 focus:py-2 focus:rounded-lg focus:bg-[#111111] focus:text-white focus:text-xs focus:font-semibold focus:shadow-lg">
     Pular para a questão atual
@@ -4206,7 +4202,7 @@ showModuleHub();
   })();
   </script>
 
-  <!-- Aviso discreto de cookies (LGPD / GTM) -->
+  <!-- Aviso discreto de cookies (LGPD / GTM Consent Mode v2) -->
   <div id="rgCookieBanner" role="dialog" aria-label="Preferências de cookies"
     class="hidden fixed bottom-4 left-4 right-4 sm:left-auto sm:right-5 sm:max-w-md z-50 rg-card rounded-2xl p-4 border border-black/15 dark:border-white/15 shadow-lg">
     <div class="flex items-start justify-between gap-3">
@@ -4245,7 +4241,11 @@ showModuleHub();
         btnAccept.addEventListener('click', function() {
           try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
           banner.classList.add('hidden');
-          if (typeof window.__rgLoadGTM === 'function') window.__rgLoadGTM();
+          if (typeof gtag === 'function') {
+            gtag('consent', 'update', { analytics_storage: 'granted' });
+          }
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: 'cookie_consent_accepted' });
         });
       }
       if (btnDecline) {
