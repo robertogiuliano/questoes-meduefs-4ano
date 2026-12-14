@@ -1,21 +1,21 @@
 # Questões MEDUEFS 4º Ano
 
-Plataforma web gratuita, leve e 100% local de questões comentadas para os módulos do 4º ano de Medicina da Universidade Estadual de Feira de Santana (UEFS).
+Plataforma web gratuita, leve e 100% local de questões comentadas e flashcards com repetição espaçada (FSRS-4.5) para os módulos do 4º ano de Medicina da Universidade Estadual de Feira de Santana (UEFS).
 
 - **Acesso online:** [robertogiuliano.github.io](https://robertogiuliano.github.io)
-- **Versão atual:** `v3.2.0` (`2026-12-07`)
-- **Total do banco:** **801 questões comentadas**
+- **Versão atual:** `v3.4.0` (`2026-12-14`)
+- **Total do banco:** **837 questões comentadas** e **377 flashcards embutidos**
 
 ---
 
 ## Módulos incluídos
 
-| Módulo | Disciplina | Provas anteriores | estilo ENAMED | Total |
-| :--- | :--- | :---: | :---: | :---: |
-| **Módulo 1** — Desordens Nutricionais e Metabólicas | `SAU 627` | 122 (2016–2026) | 171 | **293** |
-| **Módulo 2** — Saúde da Mulher | `SAU 624` | 137 (2016–2023) | 140 | **277** |
-| **Módulo 3** — Dispneia, Dor Torácica, Edemas e Tosse | `SAU 626` | 191 (2018–2025) | 40 (P01 DPOC + P02 Asma) | **231** |
-| **Total** | — | **450** | **351** | **801** |
+| Módulo | Disciplina | Provas anteriores | estilo ENAMED | Total de questões | Flashcards (FSRS) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **Módulo 1** — Desordens Nutricionais e Metabólicas | `SAU 627` | 122 (2016–2026) | 171 | **293** | **110** |
+| **Módulo 2** — Saúde da Mulher | `SAU 624` | 137 (2016–2023) | 140 | **277** | **128** |
+| **Módulo 3** — Dispneia, Dor Torácica, Edemas e Tosse | `SAU 626` | 191 (2018–2025) | 76 (P01 DPOC · P02 Asma · P03 Pneumonias e VM · P04 TEP) | **267** | **139** |
+| **Total** | — | **450** | **387** | **837** | **377** |
 
 > O painel **o que mais cai** contabiliza exclusivamente as **450 questões de provas anteriores da UEFS**, sem incluir as questões autorais (*estilo ENAMED*).
 
@@ -23,7 +23,8 @@ Plataforma web gratuita, leve e 100% local de questões comentadas para os módu
 
 ## Principais funcionalidades
 
-- **Modo estudo e simulado cronometrado:** resolva com gabarito comentado, justificativa alternativa por alternativa, tabelas clínicas e fluxogramas em SVG, ou treine em modo simulado com cronômetro.
+- **Modo estudo e simulado cronometrado:** resolva com gabarito comentado, justificativa alternativa por alternativa, tabelas clínicas e fluxogramas em SVG responsivos (adaptados aos modos claro e escuro), ou treine em modo simulado com cronômetro.
+- **Flashcards com algoritmo FSRS-4.5:** 377 cards embutidos de alto rendimento (*pergunta direta*, *microvinheta* e *cloze*), acompanhados de 42 diagramas/fluxogramas em SVG, criação de cards personalizados e exportação direta para **Anki (`.tsv`)**.
 - **Resolução ativa:** risque distratores, marque **V/F** nas assertivas (com destaque automático da alternativa compatível), grife enunciados com **marca-texto** (incluindo suporte a Apple Pencil) e escreva **anotações à margem**.
 - **Marcador de dificuldade:** todas as questões exibem o nível (*fácil*, *médio* ou *difícil*) junto ao gabarito, com interruptor opcional (**dificuldade antes**) e filtro dedicado.
 - **Valores de referência integrados:** tabela pesquisável em 8 categorias clínicas (**valores de ref.**) e interruptor **ref. da questão**, que exibe automaticamente apenas os exames e parâmetros citados no enunciado aberto.
@@ -52,7 +53,7 @@ Plataforma web gratuita, leve e 100% local de questões comentadas para os módu
 
 ## Privacidade, dados locais e backup
 
-- **Sem login e sem servidor:** respostas, grifos, marcações V/F, anotações e preferências ficam salvos localmente no navegador (`localStorage` + `IndexedDB`).
+- **Sem login e sem servidor:** respostas, histórico do FSRS, cards personalizados, grifos, marcações V/F, anotações e preferências ficam salvos localmente no navegador (`localStorage` + `IndexedDB`).
 - **Backup em `.json`:** em **desempenho**, você pode exportar e importar seu progresso em `.json` a qualquer momento para continuar de onde parou em outro dispositivo (retrocompatível entre versões).
 - **Analytics e cookies:** utiliza Google Tag Manager (`GTM-WRR583JS`) com **Google Consent Mode v2** (`analytics_storage: denied` por padrão até o aceite explícito no aviso de cookies).
 
@@ -62,6 +63,8 @@ Plataforma web gratuita, leve e 100% local de questões comentadas para os módu
 
 Este projeto segue [Semantic Versioning 2.0.0](https://semver.org/) (`vMAJOR.MINOR.PATCH`) e o formato [Keep a Changelog](https://keepachangelog.com/).
 
+- **`v3.4.0` (`2026-12-14`):** +16 questões do Problema 4 (Tromboembolismo Pulmonar — TEP, Módulo 3), +28 flashcards FSRS de TEP, +9 fluxogramas/diagramas SVG responsivos compatíveis com modo claro/escuro (5 em gabaritos de questões + 4 em flashcards) e suporte nativo à renderização inline de `flowchartSvg` no bloco de comentários.
+- **`v3.3.0` (`2026-12-11`):** +20 questões do Problema 3 (Pneumonias e Ventilação Mecânica, Módulo 3) e lançamento do sistema integrado de **Flashcards FSRS-4.5** (349 cards iniciais, 38 SVGs didáticos, cards personalizados e exportação para Anki).
 - **`v3.2.0` (`2026-12-07`):** +20 questões do Problema 2 (Asma, Módulo 3), resposta liberada após apertar `C` e botão fixo **Refazer questão** na barra inferior.
 - **`v3.1.1` (`2026-12-06`):** correção da detecção do `GTM-WRR583JS` e revisão geral de UI, UX, performance (debounce) e acessibilidade WCAG AA.
 - **`v3.1.0` (`2026-12-06`):** marcador de dificuldade com toggle, tabela e card contextual de valores de referência e guia **como usar**.
