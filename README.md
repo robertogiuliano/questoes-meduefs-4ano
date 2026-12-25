@@ -1,81 +1,76 @@
 # Questões MEDUEFS 4º Ano
 
-Plataforma web gratuita, leve e 100% local de questões comentadas e flashcards com repetição espaçada (FSRS-4.5) para os módulos do 4º ano de Medicina da Universidade Estadual de Feira de Santana (UEFS).
+Questões comentadas e flashcards para o 4º ano de Medicina da Universidade Estadual de Feira de Santana (UEFS). É gratuito, funciona no navegador e não pede cadastro.
 
-- **Acesso online:** [robertogiuliano.github.io](https://robertogiuliano.github.io)
-- **Versão atual:** `v3.4.0` (`2026-12-14`)
-- **Total do banco:** **837 questões comentadas** e **377 flashcards embutidos**
+**Acesse:** [robertogiuliano.github.io](https://robertogiuliano.github.io)
 
----
+**Versão atual:** `v3.5.0` (25/12/2026), com **1.137 questões** e **377 flashcards**
 
-## Módulos incluídos
+## O que tem em cada módulo
 
-| Módulo | Disciplina | Provas anteriores | estilo ENAMED | Total de questões | Flashcards (FSRS) |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **Módulo 1** — Desordens Nutricionais e Metabólicas | `SAU 627` | 122 (2016–2026) | 171 | **293** | **110** |
-| **Módulo 2** — Saúde da Mulher | `SAU 624` | 137 (2016–2023) | 140 | **277** | **128** |
-| **Módulo 3** — Dispneia, Dor Torácica, Edemas e Tosse | `SAU 626` | 191 (2018–2025) | 76 (P01 DPOC · P02 Asma · P03 Pneumonias e VM · P04 TEP) | **267** | **139** |
-| **Total** | — | **450** | **387** | **837** | **377** |
+| Módulo | Disciplina | Provas anteriores | Estilo ENAMED | Questões | Flashcards |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Módulo 1:** Desordens Nutricionais e Metabólicas | SAU 627 | 122 (2016 a 2026) | 171 | **293** | 110 |
+| **Módulo 2:** Saúde da Mulher | SAU 624 | 137 (2016 a 2023) | 140 | **277** | 128 |
+| **Módulo 3:** Dispneia, Dor Torácica, Edemas e Tosse | SAU 626 | 191 (2018 a 2025) | 76 | **267** | 139 |
+| **Bônus:** Fadiga, Perda de Peso e Anemias | SAU 621 | 200 (2013 a 2025) | 100 | **300** | ainda não tem |
+| **Total** | | **650** | **487** | **1.137** | **377** |
 
-> O painel **o que mais cai** contabiliza exclusivamente as **450 questões de provas anteriores da UEFS**, sem incluir as questões autorais (*estilo ENAMED*).
+As questões de estilo ENAMED são autorais. O painel **o que mais cai** conta só as 650 questões de provas anteriores da UEFS.
 
----
+## Como dá para estudar
 
-## Principais funcionalidades
+- **Modo estudo:** você responde e vê o gabarito, o comentário e as referências na hora.
+- **Simulado:** tem cronômetro, e o gabarito só aparece no final.
+- **Flashcards:** a revisão é espaçada, então cada card volta no dia certo conforme você acerta ou erra. Dá para criar os seus e levar tudo para o Anki.
+- **O que mais cai:** mostra os temas mais cobrados de cada módulo e abre as questões de cada um.
+- **Riscar, grifar e anotar:** risque alternativas, marque V ou F, grife o enunciado (funciona com Apple Pencil) e escreva suas anotações.
+- **Valores de referência:** há uma tabela com busca e a opção de ver só os exames citados na questão aberta.
+- **Filtros:** por prova, tema, dificuldade, questões erradas ou marcadas para revisão.
+- **Modo escuro**, no computador, no tablet e no celular.
 
-- **Modo estudo e simulado cronometrado:** resolva com gabarito comentado, justificativa alternativa por alternativa, tabelas clínicas e fluxogramas em SVG responsivos (adaptados aos modos claro e escuro), ou treine em modo simulado com cronômetro.
-- **Flashcards com algoritmo FSRS-4.5:** 377 cards embutidos de alto rendimento (*pergunta direta*, *microvinheta* e *cloze*), acompanhados de 42 diagramas/fluxogramas em SVG, criação de cards personalizados e exportação direta para **Anki (`.tsv`)**.
-- **Resolução ativa:** risque distratores, marque **V/F** nas assertivas (com destaque automático da alternativa compatível), grife enunciados com **marca-texto** (incluindo suporte a Apple Pencil) e escreva **anotações à margem**.
-- **Marcador de dificuldade:** todas as questões exibem o nível (*fácil*, *médio* ou *difícil*) junto ao gabarito, com interruptor opcional (**dificuldade antes**) e filtro dedicado.
-- **Valores de referência integrados:** tabela pesquisável em 8 categorias clínicas (**valores de ref.**) e interruptor **ref. da questão**, que exibe automaticamente apenas os exames e parâmetros citados no enunciado aberto.
-- **Filtros e navegação rápida:** filtre por módulo, prova, *estilo ENAMED*, tema, **caderno de erros**, revisão ou dificuldade; embaralhe/desembaralhe a fila, pule para qualquer número (**ir #**), refaça questões após errar ou responda normalmente mesmo depois de espiar o comentário (`C`).
-- **Guia inicial e acessibilidade:** tela **como usar** no primeiro acesso (sempre reabrível no topo e rodapé), modo escuro com contraste WCAG AA, suporte a `prefers-reduced-motion` e navegação por teclado.
+## Sobre o conteúdo
 
----
+Todas as questões e flashcards trazem a fonte usada, como diretrizes, artigos e livros. Algumas questões antigas ficaram desatualizadas ou têm mais de uma resposta defensável, e isso está avisado no comentário. Quatro foram anuladas e não contam na pontuação.
+
+Encontrou um erro? Escreva para [@robertosgiuliano](https://instagram.com/robertosgiuliano) com o nome da prova e o número da questão.
 
 ## Atalhos de teclado
 
-| Tecla | Ação |
+| Tecla | O que faz |
 | :---: | :--- |
-| `A`–`E` ou `1`–`5` | Selecionar alternativa |
-| `Shift` + `A`–`E` | Riscar / restaurar alternativa |
-| `←` / `→` | Questão anterior / próxima |
-| `U` | Ir para a próxima questão não respondida |
-| `C` | Alternar visualização do gabarito/comentário |
-| `R` | Abrir / fechar tabela de valores de referência |
-| `D` | Alternar dificuldade antes da resposta |
-| `H` | Ativar marca-texto / grifar seleção |
-| `F` | Marcar questão para revisão |
-| `/` | Focar na busca |
-| `?` | Abrir lista completa de atalhos |
+| `A` a `E` ou `1` a `5` | Seleciona a alternativa |
+| `Shift` + `A` a `E` | Risca a alternativa |
+| `Enter` | Confirma a resposta |
+| `←` e `→` | Questão anterior e próxima |
+| `U` | Próxima não respondida |
+| `C` | Mostra o comentário (modo estudo) |
+| `F` | Marca para revisão |
+| `H` | Grifa |
+| `R` | Valores de referência |
+| `D` | Mostra a dificuldade antes da resposta |
+| `/` | Busca |
+| `?` | Lista de atalhos |
 
----
+## Seu progresso
 
-## Privacidade, dados locais e backup
+Respostas, grifos, anotações e flashcards ficam salvos só no seu navegador. Se você limpar os dados dele, perde o progresso. Para trocar de aparelho ou guardar uma cópia, abra **desempenho**, clique em **baixar backup** e depois restaure no outro aparelho.
 
-- **Sem login e sem servidor:** respostas, histórico do FSRS, cards personalizados, grifos, marcações V/F, anotações e preferências ficam salvos localmente no navegador (`localStorage` + `IndexedDB`).
-- **Backup em `.json`:** em **desempenho**, você pode exportar e importar seu progresso em `.json` a qualquer momento para continuar de onde parou em outro dispositivo (retrocompatível entre versões).
-- **Analytics e cookies:** utiliza Google Tag Manager (`GTM-WRR583JS`) com **Google Consent Mode v2** (`analytics_storage: denied` por padrão até o aceite explícito no aviso de cookies).
+O site usa o Google Analytics para contar acessos. Os cookies de medição só são ligados se você aceitar o aviso.
 
----
+## Histórico
 
-## Versionamento e histórico de mudanças
-
-Este projeto segue [Semantic Versioning 2.0.0](https://semver.org/) (`vMAJOR.MINOR.PATCH`) e o formato [Keep a Changelog](https://keepachangelog.com/).
-
-- **`v3.4.0` (`2026-12-14`):** +16 questões do Problema 4 (Tromboembolismo Pulmonar — TEP, Módulo 3), +28 flashcards FSRS de TEP, +9 fluxogramas/diagramas SVG responsivos compatíveis com modo claro/escuro (5 em gabaritos de questões + 4 em flashcards) e suporte nativo à renderização inline de `flowchartSvg` no bloco de comentários.
-- **`v3.3.0` (`2026-12-11`):** +20 questões do Problema 3 (Pneumonias e Ventilação Mecânica, Módulo 3) e lançamento do sistema integrado de **Flashcards FSRS-4.5** (349 cards iniciais, 38 SVGs didáticos, cards personalizados e exportação para Anki).
-- **`v3.2.0` (`2026-12-07`):** +20 questões do Problema 2 (Asma, Módulo 3), resposta liberada após apertar `C` e botão fixo **Refazer questão** na barra inferior.
-- **`v3.1.1` (`2026-12-06`):** correção da detecção do `GTM-WRR583JS` e revisão geral de UI, UX, performance (debounce) e acessibilidade WCAG AA.
-- **`v3.1.0` (`2026-12-06`):** marcador de dificuldade com toggle, tabela e card contextual de valores de referência e guia **como usar**.
-- **`v3.0.0` (`2026-12-06`):** Módulo 3 completo (SAU 626), nova identidade visual `rg¹`, calibração real de *o que mais cai* e padronização *estilo ENAMED*.
-- **`v2.0.0` (`2026-12-03`):** arquitetura multimódulo unificada (SAU 627 + SAU 624), justificativas por alternativa e toggles interativos de V/F.
-- **`v1.0.0` (`2026-11-29`):** lançamento inicial do banco de questões em arquivo HTML único.
-
----
+- **v3.5.0** (25/12/2026): entrou o bônus SAU 621, com 300 questões. Todas as questões e flashcards ganharam referências, os temas e o painel **o que mais cai** foram revisados, e os textos ficaram mais simples.
+- **v3.4.0** (14/12/2026): Problema 4 do Módulo 3 (tromboembolismo pulmonar), com 16 questões, 28 flashcards e fluxogramas.
+- **v3.3.0** (11/12/2026): Problema 3 do Módulo 3 (pneumonias e ventilação mecânica), com 20 questões, e estreia dos flashcards.
+- **v3.2.0** (07/12/2026): Problema 2 do Módulo 3 (asma), com 20 questões, e botão de refazer questão.
+- **v3.1.0 e v3.1.1** (06/12/2026): dificuldade das questões, valores de referência, guia **como usar** e ajustes de visual e acessibilidade.
+- **v3.0.0** (06/12/2026): Módulo 3 e nova identidade visual.
+- **v2.0.0** (03/12/2026): Módulos 1 e 2 no mesmo site e explicação por alternativa.
+- **v1.0.0** (29/11/2026): primeira versão.
 
 ## Autor
 
-Desenvolvido por **Roberto Giuliano** ([@robertosgiuliano](https://instagram.com/robertosgiuliano)) — Medicina UEFS.
+Feito por **Roberto Giuliano** ([@robertosgiuliano](https://instagram.com/robertosgiuliano)), Medicina UEFS.
 
-> Material de uso educacional voltado para estudo e revisão acadêmica. Não substitui diretrizes oficiais nem conduta clínica supervisionada.
+Material de estudo. Não substitui as diretrizes oficiais nem a supervisão clínica.
