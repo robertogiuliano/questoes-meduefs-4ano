@@ -1,10 +1,10 @@
 # Questões MEDUEFS 4º Ano
 
-Questões comentadas e flashcards para o 4º ano de Medicina da Universidade Estadual de Feira de Santana (UEFS). É gratuito, funciona no navegador e não pede cadastro.
+Questões comentadas e flashcards para o 4º ano de Medicina da Universidade Estadual de Feira de Santana (UEFS). É gratuito, funciona no navegador e não exige conta.
 
 **Acesse:** [robertogiuliano.github.io](https://robertogiuliano.github.io)
 
-**Versão atual:** `v3.5.0` (25/12/2026), com **1.137 questões** e **377 flashcards**
+**Versão atual:** `v3.6.0` (28/12/2026), com **1.137 questões** e **377 flashcards**
 
 ## O que tem em cada módulo
 
@@ -54,12 +54,17 @@ Encontrou um erro? Escreva para [@robertosgiuliano](https://instagram.com/robert
 
 ## Seu progresso
 
-Respostas, grifos, anotações e flashcards ficam salvos só no seu navegador. Se você limpar os dados dele, perde o progresso. Para trocar de aparelho ou guardar uma cópia, abra **desempenho**, clique em **baixar backup** e depois restaure no outro aparelho.
+Sem conta, respostas, grifos, anotações e flashcards ficam salvos só no seu navegador. Se você limpar os dados dele, perde o progresso.
+
+Se quiser estudar em mais de um aparelho, clique em **entrar** e use sua conta Google. O progresso dos aparelhos é somado. Também dá para guardar uma cópia em **desempenho**, no botão **baixar backup**.
+
+Para quem entra, o site guarda nome, e-mail, foto e progresso no Firebase, do Google. Os outros usuários não veem esses dados. Para apagar tudo, use **apagar minha conta**.
 
 O site usa o Google Analytics para contar acessos. Os cookies de medição só são ligados se você aceitar o aviso.
 
 ## Histórico
 
+- **v3.6.0** (28/12/2026): conta opcional com Google, para continuar de onde parou em outro aparelho.
 - **v3.5.0** (25/12/2026): entrou o bônus SAU 621, com 300 questões. Todas as questões e flashcards ganharam referências, os temas e o painel **o que mais cai** foram revisados, e os textos ficaram mais simples.
 - **v3.4.0** (14/12/2026): Problema 4 do Módulo 3 (tromboembolismo pulmonar), com 16 questões, 28 flashcards e fluxogramas.
 - **v3.3.0** (11/12/2026): Problema 3 do Módulo 3 (pneumonias e ventilação mecânica), com 20 questões, e estreia dos flashcards.
